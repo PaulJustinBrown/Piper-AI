@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piper AI • Northline</title>
+<link rel="stylesheet" href="/style.css">
+<header><strong><i>↗</i> Piper AI</strong><small>INDEPENDENT MVP</small></header>
+<main>
+<section>
+<div class="top"><b>Northline assistant</b><button id="reset">New chat</button></div>
+<div id="deck">
+<small id="index"></small>
+<h2 id="title"></h2><div id="copy"></div>
+<p id="question"></p>
+<div class="nav"><button id="prev" aria-label="Previous slide">←</button>
+<button id="next" aria-label="Next slide">→</button>
+<button id="read">Play narration</button>
+<button id="camera">Camera preview</button></div>
+<video id="video" autoplay muted playsinline hidden></video>
+</div>
+<div id="log" aria-live="polite"></div>
+<div class="chips"><button>Pricing</button><button>CRM integrations</button><button>Security</button></div>
+<form id="chat">
+<input id="msg" maxlength="600" aria-label="Message" placeholder="Ask about Northline…" required autocomplete="off">
+<button type="button" id="mic" hidden>Dictate</button>
+<button class="primary" id="send">Send ↑</button>
+</form>
+<footer><label><input id="audio" type="checkbox"> Read replies aloud</label><span id="mode">Sample data</span></footer>
+</section>
+<aside>
+<small>PERSONAL WALKTHROUGH</small>
+<h1>Reserve a demo</h1>
+<p>Tell us what you want to explore. Use fictional details only.</p>
+<form id="request">
+<label>Name<input name="name" placeholder="Alex Lee" required maxlength="80"></label>
+<label>Work email<input type="email" name="email" placeholder="alex@example.com" required maxlength="180"></label>
+<label>Team size<select name="size"><option>1–10</option><option>11–50</option><option>51–200</option><option>201+</option></select></label>
+<label>Focus<select name="need"><option>General tour</option><option>Lead routing</option><option>CRM sync</option><option>Security</option></select></label>
+<label>Demo time · your local zone<select name="time" required></select></label>
+<label><input type="checkbox" required name="consent"> Save details and topics locally</label>
+<button class="primary">Reserve a demo →</button>
+</form>
+<p id="result" role="status">No email or calendar invite will be sent.</p>
+<details id="handoff" hidden><summary>View sample sales handoff</summary><p id="summary"></p><b>Unsent follow-up draft</b><p id="draft"></p></details></aside>
+</main>
+<script src="/app.js"></script>
+</html>

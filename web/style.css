@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{background:#eff3f1;color:#172e2e;font:16px/1.55 system-ui;margin:0 auto;max-width:1170px;padding:3vw}
+header,footer,.top,#chat,.chips{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{margin-bottom:26px;font-size:24px;letter-spacing:-1px}
+small{letter-spacing:2px;font-size:11px;font-weight:700}
+i{background:#c1fa78;border-radius:10px;padding:2px 9px;font-style:normal}
+main{display:grid;grid-template-columns:1.85fr 1fr;gap:20px}
+section,aside{border-radius:22px;padding:26px;background:white;box-shadow:0 6px 24px #1232}
+section{display:flex;flex-direction:column;min-width:0}
+aside{background:#123c39;color:white}
+aside small{color:#c1fa78}
+h1{margin:8px 0;letter-spacing:-1px;font-size:27px}
+p{margin:8px 0 16px;font-size:14px;color:#cee0dc}
+button,input,select{font:inherit;color:inherit;padding:11px;border-radius:10px;min-width:0;border:1px solid #d7e2de;background:white}
+button{cursor:pointer;font-size:14px;font-weight:600}
+button:hover{filter:brightness(.94)}
+button:disabled{opacity:.55}
+.primary{background:#123c39;color:white;border:none;padding-inline:18px}
+aside .primary{background:#c1fa78;color:#123c39}
+#request{display:grid;gap:11px;font-size:14px}
+aside input:not([type=checkbox]),select{display:block;width:100%;margin-top:4px;color:#183533;padding:8px}
+#log{height:410px;flex:auto;overflow:auto;padding:24px 0}
+article{max-width:85%;width:fit-content;padding:15px 19px;border-radius:17px 17px 17px 2px;background:#f0f4f3;margin-bottom:14px;overflow-wrap:anywhere}
+.you{margin-left:auto;background:#123c39;color:white;border-radius:17px 17px 2px}
+.chips{justify-content:flex-start;flex-wrap:wrap;margin:14px 0}
+.chips button{border-radius:26px;padding:7px 13px;font-size:13px}
+#msg{flex:1}
+footer{margin-top:14px;color:#536963;font-size:13px}
+#result{margin:14px 0 0}
+@media(max-width:800px){main{grid-template-columns:1fr}section,aside{padding:16px}#log{height:40vh}#chat button{padding:10px}header{margin:12px 0}}
+#deck{margin-top:16px;background:linear-gradient(120deg,#103b38,#1a5650);color:white;padding:20px;border-radius:16px}
+#deck small{color:#bffa83}h2{margin:6px 0;font-size:23px}
+#copy{font-size:15px}.nav{display:flex;gap:8px;flex-wrap:wrap}
+.nav button{padding:6px 10px;color:#133d39;font-size:13px}
+#video{width:180px;max-width:100%;border-radius:10px;margin-top:10px;transform:scaleX(-1)}
+#log{height:250px}summary{cursor:pointer}#handoff{overflow-wrap:anywhere}
